@@ -1,9 +1,20 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+"IEEE TVCG / ISMAR'26":
+  color: "#7B1FA2"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"ACM ImmerCom'26":
+  color: "#D97706"
 
-"Vision":
-  color: "#009f36"
+"XR Security'26":
+  color: "#D97706"
+
+"IEEE INFOCOM'26":
+  color: "#005A9C"
+
+"IEEE IoT-M'25":
+  color: "#00897B"
+
+"IEEE DTWIN'25":
+  color: "#D97706"
+
+"arXiv'26":
+  color: "#757575"
