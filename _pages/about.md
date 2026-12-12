@@ -22,8 +22,9 @@ latest_posts:
   enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Welcome to my homepage!
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+I am currently a Ph.D. candidate in Electrical Engineering at The Pennsylvania State University, advised by Prof. Bin Li. Prior to joining Penn State, I received my master degree in Mechanical Engineering from the National University of Singapore (NUS) in 2023 and my bachelor degree in Mechanical Design, Manufacturing and Automation from Shandong University (Weihai) in 2022.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+My academic journey from mechanical engineering to electrical engineering has shaped my interdisciplinary perspective on intelligent systems. My research spans artificial intelligence, digital twins, robotics, extended reality (VR/AR), and wireless communication networks, with an emphasis on bridging theoretical foundations, system development, and platform validation. My current research focus on Human-Centered Physical AI and Digital Twin Systems. My research explores how humans, intelligent agents, and digital representations of the physical world can work together to perceive, understand, and act in dynamic environments, particularly under communication and computational constraints.
+
