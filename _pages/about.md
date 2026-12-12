@@ -12,7 +12,7 @@ profile:
     <p>Electrical Engineering West</p>
     <p>State College, PA 16803</p>
 
-selected_papers: false
+selected_papers: true
 social: true
 
 announcements:
