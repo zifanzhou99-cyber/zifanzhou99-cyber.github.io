@@ -1,0 +1,27 @@
+{% assign featured_projects = site.projects | where: "selected", true | sort: "importance" %}
+
+{% if featured_projects.size > 0 %}
+
+<div class="projects" style="clear: both; margin-top: 2rem;">
+
+  <hr>
+
+  <h2>Selected Projects</h2>
+
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+
+    {% for project in featured_projects %}
+      {% include projects.liquid %}
+    {% endfor %}
+
+  </div>
+
+  <div style="text-align: right; margin-top: 1rem;">
+    <a href="{{ '/projects/' | relative_url }}">
+      View All Projects →
+    </a>
+  </div>
+
+</div>
+
+{% endif %}
