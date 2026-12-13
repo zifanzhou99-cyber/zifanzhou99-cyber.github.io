@@ -2,6 +2,7 @@
 layout: page
 title: AIMNET
 description: An IoT-empowered digital twin for environmental monitoring and early hazard detection.
+img: assets/img/projects/AIMNET.png
 importance: 1
 category: research
 ---
