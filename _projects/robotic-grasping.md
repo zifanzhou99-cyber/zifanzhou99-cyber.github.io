@@ -4,6 +4,7 @@ title: Deep Learning-Based Robotic Grasping
 description: Learning-based visual perception and autonomous robotic grasping in simulation.
 importance: 2
 category: research
+selected: false
 ---
 
 ## 🤖 Project Overview
