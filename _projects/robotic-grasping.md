@@ -2,6 +2,7 @@
 layout: page
 title: Deep Learning-Based Robotic Grasping
 description: Learning-based visual perception and autonomous robotic grasping in simulation.
+video: assets/img/projects/GGCNN.mp4
 importance: 2
 category: research
 selected: false
