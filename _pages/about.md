@@ -13,6 +13,7 @@ profile:
     <p>State College, PA 16803</p>
 
 selected_papers: true
+selected_projects: true
 social: true
 
 announcements:
@@ -39,5 +40,3 @@ My academic journey from mechanical engineering to electrical engineering has sh
 🚀 **Current Research Focus**
 
 My current research focuses on **Human-Centered Physical AI** and **Digital Twin Systems**. I explore how humans, intelligent agents, and digital representations of the physical world can work together to perceive, understand, and act in dynamic environments, particularly under communication and computational constraints.
-
-{% include selected_projects.liquid %}
