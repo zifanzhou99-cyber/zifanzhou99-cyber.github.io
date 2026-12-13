@@ -2,7 +2,7 @@
 layout: page
 title: Brain Digital Twin
 description: Patient-specific brain digital twins for Alzheimer's disease prediction, treatment optimization, and immersive visualization.
-img: assets/img/projects/brain.mp4
+video: assets/img/projects/brain.mp4
 importance: 4
 category: research
 ---
