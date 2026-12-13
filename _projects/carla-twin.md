@@ -5,6 +5,7 @@ description: A large-scale digital twin platform for networked systems research 
 video: assets/img/projects/carla.mp4
 importance: 5
 category: research
+selected: false
 ---
 
 ## 🚗 Project Overview
