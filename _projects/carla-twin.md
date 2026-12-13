@@ -2,7 +2,7 @@
 layout: page
 title: CARLA-Twin
 description: A large-scale digital twin platform for networked systems research and intelligent transportation.
-img: assets/img/projects/carla.mp4
+video: assets/img/projects/carla.mp4
 importance: 5
 category: research
 ---
