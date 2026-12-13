@@ -5,6 +5,7 @@ description: LiDAR-based SLAM, autonomous navigation, path planning, and obstacl
 video: assets/img/projects/slam.mp4
 importance: 6
 category: research
+selected: true
 ---
 
 ## 🤖 Project Overview
