@@ -5,6 +5,7 @@ description: An IoT-empowered digital twin for environmental monitoring and earl
 img: assets/img/projects/AIMNET.png
 importance: 1
 category: research
+selected: true
 ---
 
 ## 🌐 Project Overview
