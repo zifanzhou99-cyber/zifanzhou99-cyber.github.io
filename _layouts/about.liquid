@@ -65,15 +65,15 @@ layout: default
     {% endif %}
 
     <!-- Social -->
-    {% if page.selected_projects %}
-        {% include selected_projects.liquid %}
-    {% endif %}
     {% if page.social %}
       <div class="social">
         <div class="contact-icons">{% social_links %}</div>
 
         <div class="contact-note">{{ site.contact_note }}</div>
       </div>
+    {% endif %}
+    {% if page.selected_projects %}
+      {% include selected_projects.liquid %}
     {% endif %}
 
     {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}
