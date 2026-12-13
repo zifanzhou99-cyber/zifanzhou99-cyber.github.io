@@ -1,11 +1,11 @@
 ---
 layout: page
-title: projects
+title: Projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Exploring the intersection of artificial intelligence, machine learning, robotics, digital twins, and human-centered interactive systems.
 nav: true
-nav_order: 3
-display_categories: [work, fun]
+nav_order: 2
+display_categories: [research]
 horizontal: false
 ---
 
