@@ -1,0 +1,41 @@
+<div class="col">
+  <a href="{{ project.url | relative_url }}"
+     style="text-decoration: none; color: inherit;">
+
+    <div class="card h-100 hoverable"
+         style="overflow: hidden;">
+
+      <div class="card-body">
+        <h2 class="card-title" style="font-size: 1.6rem;">
+          {{ project.title }}
+        </h2>
+
+        <p class="card-text">
+          {{ project.description }}
+        </p>
+      </div>
+
+      {% if project.video %}
+
+        <video
+          src="{{ project.video | relative_url }}"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          style="width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block;">
+        </video>
+
+      {% elsif project.img %}
+
+        <img
+          src="{{ project.img | relative_url }}"
+          alt="{{ project.title }}"
+          style="width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block;">
+
+      {% endif %}
+
+    </div>
+  </a>
+</div>
