@@ -1,27 +1,27 @@
-{% assign featured_projects = site.projects | where: "selected", true | sort: "importance" %}
-
-{% if featured_projects.size > 0 %}
-
 <div class="projects" style="clear: both; margin-top: 2rem;">
-
   <hr>
 
   <h2>Selected Projects</h2>
 
+  {% assign sorted_projects = site.projects | sort: 'importance' %}
+  {% assign selected_count = 0 %}
+
   <div class="row row-cols-1 row-cols-md-3 g-4">
-
-    {% for project in featured_projects %}
-      {% include projects.liquid %}
+    {% for project in sorted_projects %}
+      {% if project.selected == true or project.selected == 'true' %}
+        {% include projects.liquid %}
+        {% assign selected_count = selected_count | plus: 1 %}
+      {% endif %}
     {% endfor %}
-
   </div>
+
+  {% if selected_count == 0 %}
+    <p>No selected projects found.</p>
+  {% endif %}
 
   <div style="text-align: right; margin-top: 1rem;">
     <a href="{{ '/projects/' | relative_url }}">
       View All Projects →
     </a>
   </div>
-
 </div>
-
-{% endif %}
