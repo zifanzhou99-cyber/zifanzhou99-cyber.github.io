@@ -5,6 +5,7 @@ description: Patient-specific brain digital twins for Alzheimer's disease predic
 video: assets/img/projects/brain.mp4
 importance: 4
 category: research
+selected: false
 ---
 
 ## 🧠 Project Overview
