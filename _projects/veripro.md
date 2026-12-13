@@ -5,6 +5,7 @@ description: Mixed reality collaboration, human performance, engagement, and tru
 video: assets/img/projects/darpa.mp4
 importance: 3
 category: research
+selected: true
 ---
 
 ## 🥽 Project Overview
