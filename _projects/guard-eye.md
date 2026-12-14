@@ -5,7 +5,7 @@ description: An AI-powered wearable system for real-time eye health monitoring a
 video: assets/img/projects/guard-eye.mp4
 importance: 7
 category: research
-selected: false
+selected: true
 ---
 
 ## 👓 Project Overview
